@@ -14,9 +14,12 @@ This is the design documentation for the notification system project.
 
 ## Project Structure
 ```
-affordmed-evaluation
+2117230070022
 │
-├── backend
+├── logging_middleware
+│   └── logger.js
+│
+├── notification_app_be
 │   ├── controllers
 │   ├── middleware
 │   │    └── logger.js
@@ -24,7 +27,9 @@ affordmed-evaluation
 │   ├── server.js
 │   └── package.json
 │
-└── frontend
+├── notification_app_fe
+│
+└── notification_system_design.md
 ```
 
 ## Next Steps
